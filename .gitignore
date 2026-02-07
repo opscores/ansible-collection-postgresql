@@ -1,0 +1,134 @@
+# Ansible-specific ignores
+*.retry
+.retry
+.ansible-lint
+.ansible/
+.venv/
+venv/
+env/
+.env
+.terraform/
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Environment
+.envrc
+.terraform
+.terragrunt-cache/
+
+# Secrets and sensitive data
+secrets/
+credentials.yml
+vault.yml
+*.vault
+passwords/
+.ssh/
+
+# Inventory and configuration files that might contain sensitive data
+inventory/
+group_vars/
+host_vars/
+environments/
+
+# Local configuration overrides
+local.yml
+local_settings.yml
+
+# Testing
+.tests/
+.molecule/
+molecule/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Documentation builds
+docs/_build/
+
+# IDE
+.vscode/settings.json
+.settings/
+factorypath
+
+# Ansible artifacts
+*.gcda
+*.gcno
+
+# Ansible collections and plugins specific
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.nox/
+.hypothesis/
+.cache/
+
+# Ansible module backups
+*.backup
+*.orig
+*.rej
+
+# Ansible vault
+.vault_pass
+
+# Ansible logs and temporary files
+.ansible.log
+.ansible/
+.ansible-playbook.log
+.ansible-runner/
+
+# Ansible configuration and temporary files
+.ansible.cfg
+.ansible-local/
